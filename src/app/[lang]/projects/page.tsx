@@ -6,7 +6,7 @@ import ProjectGrid from '@/components/ProjectGrid';
 
 export default async function ProjectsPage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
-  const dict = await getDictionary(lang);
+  const dict = await getDictionary(lang as Locale);
 
   return (
     <div className="flex min-h-screen flex-col">

@@ -6,7 +6,7 @@ import { Truck, Ruler, ShieldCheck, HardHat } from 'lucide-react';
 
 export default async function ServicesPage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
-  const dict = await getDictionary(lang);
+  const dict = await getDictionary(lang as Locale);
 
   const services = [
     {

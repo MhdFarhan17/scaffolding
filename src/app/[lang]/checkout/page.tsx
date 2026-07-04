@@ -11,7 +11,7 @@ export const metadata = {
 
 export default async function CheckoutPage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
-  const dict = await getDictionary(lang);
+  const dict = await getDictionary(lang as Locale);
 
   return (
     <div className="flex min-h-screen flex-col">

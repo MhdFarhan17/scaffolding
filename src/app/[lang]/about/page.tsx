@@ -8,7 +8,7 @@ import { supabase } from '@/lib/supabase';
 
 export default async function AboutPage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
-  const dict = await getDictionary(lang);
+  const dict = await getDictionary(lang as Locale);
   const { data: settings } = await supabase.from('settings').select('*').single();
 
   return (
