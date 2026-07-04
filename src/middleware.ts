@@ -4,6 +4,11 @@ import type { NextRequest } from 'next/server';
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
   
+  // Handle root route redirection to default locale
+  if (pathname === '/') {
+    return NextResponse.redirect(new URL('/id', request.url));
+  }
+  
   // Apply middleware only to /admin routes
   if (pathname.includes('/admin') && !pathname.includes('/admin/login')) {
     const session = request.cookies.get('scaffoldpro_admin_session');
