@@ -15,11 +15,11 @@ export function generateStaticParams() {
   ];
 }
 
-export default async function LegalPage({ params }: { params: Promise<{ lang: Locale, slug: string }> }) {
+export default async function LegalPage({ params }: { params: Promise<{ lang: string, slug: string }> }) {
   const { lang, slug } = await params;
-  const dict = await getDictionary(lang);
+  const dict = await getDictionary(lang as Locale);
   
-  const content = getLegalContent(slug, lang);
+  const content = getLegalContent(slug, lang as Locale);
 
   if (!content) {
     notFound();

@@ -6,7 +6,7 @@ import { MapPin, Phone, MessageCircle, Clock, Building2 } from 'lucide-react';
 import Image from 'next/image';
 import { supabase } from '@/lib/supabase';
 
-export default async function AboutPage({ params }: { params: Promise<{ lang: Locale }> }) {
+export default async function AboutPage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
   const dict = await getDictionary(lang);
   const { data: settings } = await supabase.from('settings').select('*').single();

@@ -4,7 +4,7 @@ import { getDictionary } from '@/lib/dictionary';
 import { Locale } from '@/i18n.config';
 import { Truck, Ruler, ShieldCheck, HardHat } from 'lucide-react';
 
-export default async function ServicesPage({ params }: { params: Promise<{ lang: Locale }> }) {
+export default async function ServicesPage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
   const dict = await getDictionary(lang);
 

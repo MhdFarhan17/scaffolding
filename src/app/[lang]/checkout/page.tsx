@@ -9,7 +9,7 @@ export const metadata = {
   description: 'Complete your scaffolding rental order.',
 };
 
-export default async function CheckoutPage({ params }: { params: Promise<{ lang: Locale }> }) {
+export default async function CheckoutPage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
   const dict = await getDictionary(lang);
 

@@ -10,7 +10,7 @@ export const metadata = {
   description: 'Browse our comprehensive selection of premium scaffolding equipment.',
 };
 
-export default async function ProductsPage({ params }: { params: Promise<{ lang: Locale }> }) {
+export default async function ProductsPage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
   const dict = await getDictionary(lang);
 

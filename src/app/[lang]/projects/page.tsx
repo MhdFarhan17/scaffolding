@@ -4,7 +4,7 @@ import { getDictionary } from '@/lib/dictionary';
 import { Locale } from '@/i18n.config';
 import ProjectGrid from '@/components/ProjectGrid';
 
-export default async function ProjectsPage({ params }: { params: Promise<{ lang: Locale }> }) {
+export default async function ProjectsPage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
   const dict = await getDictionary(lang);
 
