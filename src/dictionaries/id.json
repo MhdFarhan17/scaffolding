@@ -1,0 +1,130 @@
+{
+  "navbar": {
+    "home": "Beranda",
+    "products": "Produk",
+    "projects": "Proyek",
+    "service": "Layanan",
+    "about": "Tentang",
+    "catalog": "Katalog"
+  },
+  "hero": {
+    "badge": "Peralatan Profesional",
+    "title1": "Tingkatkan Pembangunan Anda",
+    "title2": "Dengan Scaffolding Premium",
+    "subtitle": "Solusi sewa scaffolding yang kuat, aman, dan efisien untuk profesional konstruksi modern. Mulai proyek besar Anda dengan pondasi yang kokoh.",
+    "cta": "Jelajahi Katalog",
+    "f1Title": "Keamanan 100%",
+    "f1Desc": "Standar kualitas tersertifikasi",
+    "f2Title": "Pengiriman Cepat",
+    "f2Desc": "Tepat waktu ke lokasi proyek",
+    "f3Title": "Pemasangan Ahli",
+    "f3Desc": "Konsultasi teknis profesional"
+  },
+  "whyUs": {
+    "title": "Kenapa Proyek Besar Harus Pilih Scaffolding Juanda?",
+    "subtitle": "Kami bukan sekadar tempat sewa. Kami adalah mitra keandalan konstruksi Anda di Samarinda.",
+    "reason1Title": "Kualitas Baja Bersertifikat",
+    "reason1Desc": "Semua scaffolding kami terbuat dari baja galvanis berkualitas tinggi yang tahan karat dan mampu menahan beban konstruksi berat.",
+    "reason2Title": "Standar Keamanan Ketat",
+    "reason2Desc": "Keamanan pekerja adalah prioritas utama. Peralatan kami rutin diinspeksi untuk memastikan tidak ada cacat sebelum disewakan.",
+    "reason3Title": "Pengiriman Tepat Waktu",
+    "reason3Desc": "Proyek tidak boleh tertunda. Armada kami siap mengirimkan pesanan Anda langsung ke lokasi proyek di seluruh Samarinda dan sekitarnya.",
+    "reason4Title": "Dukungan Teknis Ahli",
+    "reason4Desc": "Tim kami siap memberikan konsultasi gratis mengenai perhitungan kebutuhan dan cara instalasi scaffolding yang aman."
+  },
+  "catalog": {
+    "title": "Katalog Peralatan",
+    "subtitle": "Telusuri pilihan lengkap peralatan scaffolding premium kami. Tersedia untuk sewa harian, mingguan, dan bulanan.",
+    "empty": "Tidak ada produk tersedia saat ini.",
+    "day": "hari",
+    "outOfStock": "Habis",
+    "filters": {
+      "All": "Semua",
+      "Frames": "Rangka (Frames)",
+      "Accessories": "Aksesoris",
+      "Support": "Penyangga (Support)",
+      "Deck": "Papan (Deck)"
+    },
+    "addedToCart": "berhasil ditambahkan ke keranjang!"
+  },
+  "cart": {
+    "title": "Keranjang Sewa",
+    "emptyTitle": "Keranjang Anda kosong",
+    "emptyDesc": "Sepertinya Anda belum menambahkan peralatan apa pun.",
+    "browse": "Jelajahi Katalog",
+    "subtotal": "Subtotal Harian",
+    "checkout": "Lanjut ke Pembayaran",
+    "note": "Harga akhir akan dihitung berdasarkan durasi sewa di halaman pembayaran.",
+    "selectAll": "Pilih Semua",
+    "delete": "Hapus",
+    "itemsRemoved": "item dihapus",
+    "removed": "dihapus"
+  },
+  "checkout": {
+    "title": "Pembayaran",
+    "subtitle": "Tinjau barang sewaan Anda dan berikan detail pengiriman untuk menyelesaikan pesanan.",
+    "emptyTitle": "Keranjang Anda Kosong",
+    "emptyDesc": "Tambahkan beberapa peralatan scaffolding sebelum melanjutkan ke pembayaran.",
+    "return": "Kembali ke Katalog",
+    "summary": "Ringkasan Pesanan",
+    "duration": "Durasi Sewa",
+    "days": "hari",
+    "estimated": "Estimasi Total",
+    "details": "Detail Pengiriman",
+    "name": "Nama Lengkap *",
+    "companyName": "Nama Perusahaan (Opsional)",
+    "phone": "Nomor Telepon *",
+    "startDate": "Tanggal Mulai *",
+    "durationLabel": "Durasi Sewa (Hari) *",
+    "address": "Alamat Proyek / Pengiriman *",
+    "notes": "Catatan Tambahan (Opsional)",
+    "notesPlaceholder": "Ada instruksi pengiriman khusus?",
+    "mobilizationTitle": "Konfirmasi Mobilisasi",
+    "mobilizationDesc": "Saya menyetujui bahwa Biaya Mobilisasi (Antar-Jemput) belum termasuk dalam estimasi ini. Biaya akan dihitung manual oleh admin berdasarkan jarak ke lokasi proyek, dan saya bersedia menyediakan jaminan (KTP/Deposit) saat barang tiba.",
+    "processing": "Memproses Pesanan...",
+    "confirm": "Konfirmasi Pesanan via WhatsApp"
+  },
+  "footer": {
+    "desc": "Solusi sewa scaffolding premium untuk para profesional. Dibangun untuk keamanan, dirancang untuk efisiensi.",
+    "quickLinks": "Tautan Cepat",
+    "legal": "Legal",
+    "contact": "Kontak",
+    "rights": "Hak cipta dilindungi.",
+    "links": {
+      "catalog": "Katalog",
+      "about": "Tentang Kami",
+      "contact": "Kontak",
+      "terms": "Syarat & Ketentuan",
+      "privacy": "Kebijakan Privasi",
+      "rental": "Perjanjian Sewa"
+    }
+  },
+  "about": {
+    "title": "Tentang Kami",
+    "subtitle": "Pusat Sewa Scaffolding Terpercaya di Samarinda",
+    "content": "ScaffoldPro adalah perusahaan profesional terkemuka yang bergerak di bidang distribusi, penjualan, dan penyewaan alat perancah (scaffolding) bersertifikat. Produk-produk yang didistribusikan oleh ScaffoldPro telah dikenal luas dengan standar keamanan tinggi dan ketahanan yang optimal.\n\nPerancah kami merupakan solusi konstruksi berkualitas tinggi yang sangat dapat diandalkan untuk berbagai skala proyek, dari pembangunan rumah tinggal hingga proyek infrastruktur raksasa. ScaffoldPro hadir untuk mempermudah pekerjaan kontraktor dalam menanggulangi tantangan beban berat, akses ketinggian yang sulit, dan efisiensi waktu perakitan.\n\nProduk kami menggunakan sistem modular yang sangat praktis, didukung oleh aksesoris lengkap yang fleksibel untuk segala jenis bentuk perakitan. Dirancang khusus untuk menciptakan struktur tumpuan yang kokoh, scaffolding kami telah lolos uji kelayakan beban berat dan bersertifikasi SNI. Dengan menggunakan bahan dasar pipa besi hitam (black steel) tebal serta finishing cat anti-karat premium, produk ScaffoldPro dijamin tahan lama meski digunakan dalam kondisi cuaca ekstrem di lapangan."
+  },
+  "services": {
+    "title": "Layanan Kami",
+    "subtitle": "Lebih dari sekadar penyewaan, kami memberikan solusi.",
+    "s1Title": "Sewa Scaffolding Fleksibel",
+    "s1Desc": "Kami menawarkan paket sewa harian, mingguan, hingga bulanan yang dapat disesuaikan dengan timeline proyek Anda.",
+    "s2Title": "Konsultasi & Perhitungan",
+    "s2Desc": "Bingung menghitung kebutuhan? Tim ahli kami siap membantu menghitung jumlah set scaffolding yang presisi untuk efisiensi biaya.",
+    "s3Title": "Pengiriman ke Lokasi",
+    "s3Desc": "Layanan antar-jemput peralatan langsung ke lokasi proyek Anda di Samarinda dan sekitarnya.",
+    "s4Title": "Inspeksi & Pemeliharaan",
+    "s4Desc": "Setiap komponen scaffolding yang keluar dari gudang kami telah melewati proses inspeksi ketat untuk menjamin keamanan 100%."
+  },
+  "projects": {
+    "title": "Proyek Kami",
+    "subtitle": "Temukan portofolio ekstensif proyek scaffolding kami yang sukses di berbagai industri di Indonesia.",
+    "empty": "Portofolio proyek sedang diperbarui...",
+    "category": "Kategori",
+    "location": "Lokasi",
+    "year": "Tahun Selesai",
+    "viewDetails": "Lihat Detail",
+    "close": "Tutup",
+    "projectDetail": "Detail Proyek"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "navbar": {
+    "home": "Home",
+    "products": "Products",
+    "projects": "Projects",
+    "service": "Service",
+    "about": "About",
+    "catalog": "Catalog"
+  },
+  "hero": {
+    "badge": "Professional Equipment",
+    "title1": "Elevate Your Build",
+    "title2": "With Premium Scaffolding",
+    "subtitle": "Robust, safe, and efficient scaffolding rental solutions designed for modern construction professionals. Start your next big project on a solid foundation.",
+    "cta": "Explore Catalog",
+    "f1Title": "100% Safety",
+    "f1Desc": "Certified quality standards",
+    "f2Title": "Fast Delivery",
+    "f2Desc": "On-time site deployment",
+    "f3Title": "Expert Setup",
+    "f3Desc": "Professional consultation"
+  },
+  "whyUs": {
+    "title": "Why Big Projects Choose Juanda Scaffolding?",
+    "subtitle": "We are not just a rental place. We are your construction reliability partner in Samarinda.",
+    "reason1Title": "Certified Steel Quality",
+    "reason1Desc": "All our scaffolding is made of high-quality galvanized steel that is rust-resistant and capable of supporting heavy construction loads.",
+    "reason2Title": "Strict Safety Standards",
+    "reason2Desc": "Worker safety is our top priority. Our equipment is regularly inspected to ensure there are no defects before renting.",
+    "reason3Title": "On-Time Delivery",
+    "reason3Desc": "Projects cannot be delayed. Our fleet is ready to deliver your order directly to your project site across Samarinda and surrounding areas.",
+    "reason4Title": "Expert Technical Support",
+    "reason4Desc": "Our team is ready to provide free consultation regarding requirement calculations and safe scaffolding installation methods."
+  },
+  "catalog": {
+    "title": "Equipment Catalog",
+    "subtitle": "Browse our comprehensive selection of premium scaffolding equipment. Available for daily, weekly, and monthly rentals.",
+    "empty": "No products available at the moment.",
+    "day": "day",
+    "outOfStock": "Out of Stock",
+    "filters": {
+      "All": "All",
+      "Frames": "Frames",
+      "Accessories": "Accessories",
+      "Support": "Support",
+      "Deck": "Deck"
+    },
+    "addedToCart": "added to cart!"
+  },
+  "cart": {
+    "title": "Your Rental Cart",
+    "emptyTitle": "Your cart is empty",
+    "emptyDesc": "Looks like you haven't added any equipment yet.",
+    "browse": "Browse Catalog",
+    "subtotal": "Daily Subtotal",
+    "checkout": "Proceed to Checkout",
+    "note": "Final price will be calculated based on rental duration at checkout.",
+    "selectAll": "Select All",
+    "delete": "Delete",
+    "itemsRemoved": "item(s) removed",
+    "removed": "removed"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "subtitle": "Review your rental items and provide delivery details to complete your order.",
+    "emptyTitle": "Your Cart is Empty",
+    "emptyDesc": "Add some scaffolding equipment before proceeding to checkout.",
+    "return": "Return to Catalog",
+    "summary": "Order Summary",
+    "duration": "Rental Duration",
+    "days": "days",
+    "estimated": "Estimated Total",
+    "details": "Delivery Details",
+    "name": "Full Name *",
+    "companyName": "Company Name (Optional)",
+    "phone": "Phone Number *",
+    "startDate": "Start Date *",
+    "durationLabel": "Rental Duration (Days) *",
+    "address": "Project / Delivery Address *",
+    "notes": "Additional Notes (Optional)",
+    "notesPlaceholder": "Any specific delivery instructions?",
+    "mobilizationTitle": "Mobilization Confirmation",
+    "mobilizationDesc": "I agree that the Mobilization Fee (Delivery/Pickup) is not included in this estimate. The fee will be calculated manually by admin based on the distance to the project site, and I am willing to provide a guarantee (ID Card/Deposit) upon delivery.",
+    "processing": "Processing Order...",
+    "confirm": "Confirm Order via WhatsApp"
+  },
+  "footer": {
+    "desc": "Premium scaffolding rental solutions for professionals. Built for safety, designed for efficiency.",
+    "quickLinks": "Quick Links",
+    "legal": "Legal",
+    "contact": "Contact",
+    "rights": "All rights reserved.",
+    "links": {
+      "catalog": "Catalog",
+      "about": "About Us",
+      "contact": "Contact",
+      "terms": "Terms of Service",
+      "privacy": "Privacy Policy",
+      "rental": "Rental Agreement"
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Trusted Scaffolding Rental Center in Samarinda",
+    "content": "ScaffoldPro is a leading professional company engaged in the distribution, sale, and rental of certified scaffolding equipment. The products distributed by ScaffoldPro are widely recognized for their high safety standards and optimal durability.\\n\\nOur scaffolding provides high-quality, highly reliable construction solutions for various project scales, from residential builds to massive infrastructure projects. ScaffoldPro is here to facilitate contractors in overcoming heavy load challenges, difficult height access, and assembly time efficiency.\\n\\nOur products utilize a highly practical modular system, supported by complete accessories that are flexible for all types of assembly configurations. Specifically designed to create robust support structures, our scaffolding has passed heavy load feasibility tests and is SNI certified. Utilizing thick black steel pipes and a premium anti-rust paint finish, ScaffoldPro products are guaranteed to last even under extreme weather conditions on site."
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "More than just rentals, we provide solutions.",
+    "s1Title": "Flexible Scaffolding Rental",
+    "s1Desc": "We offer daily, weekly, and monthly rental packages that can be adjusted to your project timeline.",
+    "s2Title": "Consultation & Calculation",
+    "s2Desc": "Confused about calculating needs? Our expert team is ready to help calculate the precise number of scaffolding sets for cost efficiency.",
+    "s3Title": "On-Site Delivery",
+    "s3Desc": "Delivery and pick-up service directly to your project site in Samarinda and surrounding areas.",
+    "s4Title": "Inspection & Maintenance",
+    "s4Desc": "Every scaffolding component that leaves our warehouse has passed a rigorous inspection process to guarantee 100% safety."
+  },
+  "projects": {
+    "title": "Our Projects",
+    "subtitle": "Discover our extensive portfolio of successful scaffolding projects across various industries in Indonesia.",
+    "empty": "Project portfolio is being updated...",
+    "category": "Category",
+    "location": "Location",
+    "year": "Completion Year",
+    "viewDetails": "View Details",
+    "close": "Close",
+    "projectDetail": "Project Details"
+  }
+}
